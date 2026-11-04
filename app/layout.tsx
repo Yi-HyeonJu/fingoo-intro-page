@@ -21,7 +21,10 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
   },
   verification: {
-    google: "eLU4yIrkHBhn1KiFge0fZBk5b6FsjQr8uSihW04a3pY",
+    google: [
+      "eLU4yIrkHBhn1KiFge0fZBk5b6FsjQr8uSihW04a3pY",
+      "48ZJxgQabdBZah3QZ08dkCgM1HnQnsnmHa8UaLgzc68",
+    ],
   },
 };
 
